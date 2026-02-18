@@ -24,7 +24,7 @@ python-dotenv
 
 ## PROJECT DOCUMENTATION
 The link for the project documentation that has more information about this project : 
-https://drive.google.com/file/d/1dEqxAIe6RzOhkm67_-zDwKNG3SWCI8ic/view?usp=sharing
+file:///C:/Users/hp/Downloads/Gemini%20Historical%20Artifact%20Description%20App%20Final%20Report%20(1).pdf
 ## DEMO VIDEO
 The link for the demo video of the project : https://drive.google.com/file/d/10l5jT9GGMeM4UUmOVSsrj8VZG-tQ1slN/view?usp=sharing
 
